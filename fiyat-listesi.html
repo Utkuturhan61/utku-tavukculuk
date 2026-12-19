@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Utku Tavukçuluk güncel dökme ve tabaklı piliç fiyat listesi.">
+    <title>Utku Tavukçuluk | Fiyat Listesi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo"><span>UTKU</span> Tavukçuluk</a>
+            <nav class="nav-links">
+                <a href="index.html">Ana Sayfa</a>
+                <a href="hakkimizda.html">Hakkımızda</a>
+                <a href="urunler.html">Ürünler</a>
+                <a href="fiyat-listesi.html" class="active">Fiyat Listesi</a>
+                <a href="iletisim.html">İletişim</a>
+            </nav>
+            <button id="tema-btn" class="tema-btn" onclick="temaDegistir()">🌙 Koyu Mod</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <h1>Güncel Fiyat Listesi</h1>
+                <p>Bütün piliç, but, göğüs, kanat ve sakatat grupları dökme / tabaklı kilogram fiyatları.</p>
+            </div>
+        </section>
+
+        <section class="section section-acik">
+            <div class="container">
+                <div class="table-wrap">
+                    <table class="fiyat-tablo">
+                        <tbody>
+                            <tr class="grup-baslik"><th>Kod</th><th>Poşetli Bütün Piliç Ürünler</th><th colspan="2">Birim Fiyat</th></tr>
+                            <tr><td>19179</td><td>DÖKME KUTULU BÜTÜN PİLİÇ</td><td colspan="2">96,00 ₺</td></tr>
+                            <tr><td>19173</td><td>POŞETLİ KUTULU BÜTÜN PİLİÇ</td><td colspan="2">97,00 ₺</td></tr>
+                            <tr><td>19033</td><td>POŞETLİ KUTULU BÜTÜN PİLİÇ 1000-1300 GR ARASI</td><td colspan="2">103,00 ₺</td></tr>
+                            <tr><td>32036</td><td>POŞETLİ 1400 - 1500 GR ARASI</td><td colspan="2">103,00 ₺</td></tr>
+                            <tr><td>N001</td><td>ŞOKLUN ANAÇ PİLİÇ</td><td colspan="2">92,00 ₺</td></tr>
+
+                            <tr class="grup-baslik"><th>Kod</th><th>But Grubu</th><th>Dökme</th><th>Tabaklı</th></tr>
+                            <tr class="onemli"><td>19101</td><td>PİLİÇ BUT</td><td>69,00 ₺</td><td>69,00 ₺</td></tr>
+                            <tr class="onemli"><td>19103</td><td>PİLİÇ BAGET</td><td>78,00 ₺</td><td>78,00 ₺</td></tr>
+                            <tr><td>19027</td><td>PİLİÇ SIRTSIZ BUT</td><td>135,00 ₺</td><td>135,00 ₺</td></tr>
+                            <tr class="onemli"><td>19130</td><td>PİLİÇ BUT İNCİK DERİLİ (SARMA)</td><td>95,00 ₺</td><td>95,00 ₺</td></tr>
+                            <tr class="onemli"><td>33856</td><td>PİLİÇ BUT İNCİK (SARMA) 200-225 GR</td><td>103,00 ₺</td><td>103,00 ₺</td></tr>
+                            <tr class="onemli"><td>19407</td><td>PİLİÇ BUT PİRZOLA DERİLİ</td><td>108,00 ₺</td><td>108,00 ₺</td></tr>
+                            <tr class="onemli"><td>19105</td><td>PİLİÇ D.SİZ K.SİZ (BUT IZGARA)</td><td>182,00 ₺</td><td>182,00 ₺</td></tr>
+                            <tr><td>19129</td><td>PİLİÇ BUT KUŞBAŞI</td><td>240,00 ₺</td><td>240,00 ₺</td></tr>
+                            <tr><td>4924</td><td>PİLİÇ BUT DERİLİ KEMİKSİZ</td><td>178,00 ₺</td><td>-</td></tr>
+                            <tr><td>19031</td><td>PİLİÇ BUT DERİSİZ KEMİKSİZ</td><td>189,00 ₺</td><td>-</td></tr>
+                            <tr><td>19370</td><td>PİLİÇ DERİLİ BUT IZGARA</td><td>183,00 ₺</td><td>-</td></tr>
+
+                            <tr class="grup-baslik"><th>Kod</th><th>Göğüs Grubu</th><th>Dökme</th><th>Tabaklı</th></tr>
+                            <tr><td>19022</td><td>PİLİÇ KOVAN GÖĞÜS</td><td>125,00 ₺</td><td>125,00 ₺</td></tr>
+                            <tr><td>19350</td><td>PİLİÇ KANATLI GÖĞÜS</td><td>135,00 ₺</td><td>-</td></tr>
+                            <tr><td>4306</td><td>PİLİÇ SIRTSIZ GÖĞÜS</td><td>138,00 ₺</td><td>138,00 ₺</td></tr>
+                            <tr><td>N253</td><td>PİLİÇ DÖNERLİK DERİLİ FİLETO</td><td>165,00 ₺</td><td>-</td></tr>
+                            <tr class="onemli"><td>19110</td><td>PİLİÇ BONFİLE</td><td>175,00 ₺</td><td>175,00 ₺</td></tr>
+                            <tr><td>19014</td><td>PİLİÇ LOKUM BONFİLE</td><td>195,00 ₺</td><td>195,00 ₺</td></tr>
+                            <tr><td>19032</td><td>PİLİÇ KELEBEK</td><td>92,00 ₺</td><td>92,00 ₺</td></tr>
+                            <tr><td>19365</td><td>PİLİÇ KUŞBAŞI</td><td>220,00 ₺</td><td>220,00 ₺</td></tr>
+
+                            <tr class="grup-baslik"><th>Kod</th><th>Kanat Grubu</th><th>Dökme</th><th>Tabaklı</th></tr>
+                            <tr><td>19029</td><td>PİLİÇ KANAT</td><td>122,00 ₺</td><td>122,00 ₺</td></tr>
+                            <tr><td>19108</td><td>PİLİÇ KANAT IZGARA</td><td>260,00 ₺</td><td>260,00 ₺</td></tr>
+                            <tr><td>19132</td><td>PİLİÇ KARIŞIK IZGARALIK KANAT</td><td>143,00 ₺</td><td>143,00 ₺</td></tr>
+                            <tr><td>33798</td><td>TB.PL.USTA KASAP JUMBO KANAT (700)-ADT</td><td>-</td><td>280,00 ₺</td></tr>
+                            <tr><td>33810</td><td>TB.PL.USTA KASAP JUMBO KANAT (500)-ADT</td><td>-</td><td>280,00 ₺</td></tr>
+                            <tr><td>19109</td><td>PİLİÇ KÖK KANAT</td><td>105,00 ₺</td><td>105,00 ₺</td></tr>
+
+                            <tr class="grup-baslik"><th>Kod</th><th>Sakatat ve Diğer Ürünler Grubu</th><th>Dökme</th><th>Tabaklı</th></tr>
+                            <tr><td>25339</td><td>PİLİÇ CİĞER</td><td>51,00 ₺</td><td>51,00 ₺</td></tr>
+                            <tr><td>23479</td><td>PİLİÇ TAŞLIK</td><td>66,00 ₺</td><td>66,00 ₺</td></tr>
+                            <tr><td>11427</td><td>PİLİÇ ÇORBALIK ÖNSIRT</td><td>53,00 ₺</td><td>53,00 ₺</td></tr>
+                            <tr><td>12692</td><td>PİLİÇ ÇORBALIK BUT</td><td>15,00 ₺</td><td>15,00 ₺</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Utku Tavukçuluk Gıda Ltd. Şti.</h3>
+                <p>Organize Sanayi Bölgesi 4. Cadde No: 18, Sakarya<br>Tel: (0264) 555 40 10 | info@utkutavukculuk.com</p>
+            </div>
+            <div>
+                <h4>Hızlı Menü</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimizda.html">Hakkımızda</a></li>
+                    <li><a href="urunler.html">Ürünler</a></li>
+                    <li><a href="fiyat-listesi.html">Fiyat Listesi</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Utku Tavukçuluk. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
